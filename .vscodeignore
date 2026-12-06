@@ -1,3 +1,8 @@
-/demo
+.vscode/**
 .gitignore
-colors.sass
+demo/**
+colors.scss
+icon.svg
+screenshot-*.png
+upgrade-plan.md
+*.vsix

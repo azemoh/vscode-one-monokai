@@ -1,6 +1,22 @@
 ## Changelog
 All notable changes to the "one-monokai" extension will be documented in this file.
 
+### Unreleased
+
+- Theme much more of the workbench: panel, tabs, focus borders, buttons, inputs, menus, command palette and command center, peek view, settings editor, breadcrumbs, notifications, sticky scroll, inlay hints and chat
+- Source control colors for the editor gutter and file decorations
+- Bracket pair colors from the theme palette
+- CSS/SCSS/Less: units now match numbers, property values are green and functions are cyan, as originally intended
+- Fix unreadable bright magenta in the integrated terminal
+- Remove token rules that no VS Code grammar uses
+- Add the color theme `$schema` for validation while editing
+- Stop packaging demo files, sources and the screenshot in the extension
+
+### v0.5.2
+
+- Theme `debugToolBar.background`
+- Fix markdown code block colors
+
 ### v0.4.4
 
 - Revert change to embedded ruby (erb) scope
