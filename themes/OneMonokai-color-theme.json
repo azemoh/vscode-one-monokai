@@ -44,7 +44,7 @@
     "editor.findMatchHighlightBackground": "#314365",
     "editor.foreground": "#abb2bf",
     "editor.lineHighlightBackground": "#383E4A",
-    "editor.selectionBackground": "#3E4451",
+    "editor.selectionBackground": "#4b5263",
     "editorBracketHighlight.foreground1": "#e5c07b",
     "editorBracketHighlight.foreground2": "#c678dd",
     "editorBracketHighlight.foreground3": "#56b6c2",
@@ -78,6 +78,7 @@
     "editorSuggestWidget.background": "#21252B",
     "editorSuggestWidget.border": "#181A1F",
     "editorSuggestWidget.selectedBackground": "#2c313a",
+    "editorSuggestWidget.highlightForeground": "#61afef",
     "editorUnnecessaryCode.opacity": "#000000c0",
     "editorWarning.foreground": "#e5c07b",
     "editorWhitespace.foreground": "#484a50",
@@ -111,7 +112,7 @@
     "list.activeSelectionBackground": "#2c313a",
     "list.activeSelectionForeground": "#d7dae0",
     "list.focusBackground": "#383E4A",
-    "list.highlightForeground": "#C5C5C5",
+    "list.highlightForeground": "#61afef",
     "list.hoverBackground": "#292d35",
     "list.inactiveSelectionBackground": "#2c313a",
     "list.inactiveSelectionForeground": "#d7dae0",
@@ -198,7 +199,7 @@
     "terminal.ansiBrightGreen": "#98c379",
     "terminal.ansiBrightYellow": "#e5c07b",
     "terminal.ansiBrightCyan": "#56b6c2",
-    "terminal.ansiBrightMagenta": "#c678dd",
+    "terminal.ansiBrightMagenta": "#d7a1e8",
     "terminal.ansiBrightRed": "#f44747",
     "terminal.ansiBrightWhite": "#d7dae0",
     "terminal.selectionBackground": "#3E4451",
@@ -492,8 +493,8 @@
     {
       "name": "StyleSheet Property value",
       "scope": [
-        "support.constant.property-value",
-        "support.constant.vendored.property-value"
+        "source.css support.constant",
+        "source.sass support.constant"
       ],
       "settings": {
         "foreground": "#98c379"
@@ -503,7 +504,9 @@
       "name": "StyleSheet Variable",
       "scope": [
         "variable.css",
+        "variable.argument.css",
         "variable.scss",
+        "variable.other.readwrite.less",
         "variable.less",
         "variable.sass"
       ],
@@ -514,7 +517,8 @@
     {
       "name": "StyleSheet Unit",
       "scope": [
-        "keyword.other.unit"
+        "source.css keyword.other.unit",
+        "source.sass keyword.other.unit"
       ],
       "settings": {
         "foreground": "#c678dd"

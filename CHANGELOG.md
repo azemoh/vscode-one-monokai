@@ -6,7 +6,10 @@ All notable changes to the "one-monokai" extension will be documented in this fi
 - Theme much more of the workbench: panel, tabs, focus borders, buttons, inputs, menus, command palette and command center, peek view, settings editor, breadcrumbs, notifications, sticky scroll, inlay hints and chat
 - Source control colors for the editor gutter and file decorations
 - Bracket pair colors from the theme palette
-- CSS/SCSS/Less: units now match numbers, property values are green and functions are cyan, as originally intended
+- CSS/SCSS/Less: units now match numbers, property values and other constants (named colors, font names, media types) are green and functions are cyan, as originally intended
+- CSS custom properties and Less variables are colored where they are used, not only where they are declared
+- Make search match highlights visible in Quick Open, the command palette and suggestions
+- Make selections stand out from the current line highlight
 - Fix unreadable bright magenta in the integrated terminal
 - Remove token rules that no VS Code grammar uses
 - Add the color theme `$schema` for validation while editing
