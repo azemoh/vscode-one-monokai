@@ -1,6 +1,12 @@
 ## Changelog
 All notable changes to the "one-monokai" extension will be documented in this file.
 
+### Unreleased
+
+- Turn on semantic highlighting: parameters, constants, classes and functions keep their color wherever they are used, not only where they are declared. Turn it off with `"editor.semanticHighlighting.enabled": false`
+- Built-in globals such as `Math`, `console` and `document` keep their existing colors
+- Python with Pylance: `self` and `cls` stay pink, and built-in types and constants stay cyan
+
 ### v0.6.0
 
 - Theme much more of the workbench: panel, tabs, focus borders, buttons, inputs, menus, command palette and command center, peek view, settings editor, breadcrumbs, notifications, sticky scroll, inlay hints and chat

@@ -2,6 +2,17 @@
   "$schema": "vscode://schemas/color-theme",
   "name": "One Monokai",
   "type": "dark",
+  "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "variable.defaultLibrary": "#61afef",
+    "property.defaultLibrary": "#abb2bf",
+    "property.readonly.defaultLibrary": "#61afef",
+    "class.builtin": "#56b6c2",
+    "variable.builtin": "#56b6c2",
+    "variable.readonly:python": "#56b6c2",
+    "selfParameter": { "foreground": "#e06c75", "italic": false },
+    "clsParameter": { "foreground": "#e06c75", "italic": false }
+  },
   "colors": {
     "activityBar.activeBorder": "#528bff",
     "activityBar.background": "#2F333D",
