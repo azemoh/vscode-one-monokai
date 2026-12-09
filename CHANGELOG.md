@@ -10,6 +10,8 @@ All notable changes to the "one-monokai" extension will be documented in this fi
 - CSS custom properties and Less variables are colored where they are used, not only where they are declared
 - Make search match highlights visible in Quick Open, the command palette and suggestions
 - Make selections stand out from the current line highlight
+- Status bar turns orange while debugging
+- Keep button text readable on hover
 - Fix unreadable bright magenta in the integrated terminal
 - Remove token rules that no VS Code grammar uses
 - Add the color theme `$schema` for validation while editing
