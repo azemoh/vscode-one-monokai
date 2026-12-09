@@ -11,7 +11,7 @@ jobs:
     # The Marketplace trusted publishing policy only accepts this workflow file in this environment.
     environment: release
     permissions:
-      contents: read
+      contents: write
       id-token: write
     steps:
       - uses: actions/checkout@v7
@@ -21,4 +21,12 @@ jobs:
       - name: Check tag matches package.json version
         if: github.ref_type == 'tag'
         run: test "${GITHUB_REF_NAME#v}" = "$(node -p "require('./package.json').version")"
-      - run: npx @vscode/vsce@4 publish --oidc
+      - run: npx @vscode/vsce@4 package -o one-monokai.vsix
+      - run: npx @vscode/vsce@4 publish --oidc --packagePath one-monokai.vsix
+      - name: Create GitHub release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk -v heading="### $GITHUB_REF_NAME" '$0 == heading { found = 1; next } /^### / { found = 0 } found' CHANGELOG.md > notes.md
+          gh release create "$GITHUB_REF_NAME" one-monokai.vsix --title "$GITHUB_REF_NAME" --notes-file notes.md

@@ -9,13 +9,12 @@ A cross between Monokai and One Dark theme
 
 press `ctl/command + p` to launch quick open then run
 ```
-ext install one-monokai
+ext install azemoh.one-monokai
 ```
 
 ## Screenshot
-Screenshot of Ruby and JavaScript
 
-![Theme Screenshot](screenshot-v0.2.0.png)
+![One Monokai with TypeScript in VS Code](screenshot-v0.6.0.png)
 
 If you like this theme checkout [One Dark Theme](https://marketplace.visualstudio.com/items?itemName=azemoh.theme-onedark)
 
