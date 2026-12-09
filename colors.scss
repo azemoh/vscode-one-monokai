@@ -1,4 +1,27 @@
-// One Dark Colors
+// One Monokai Color Mapping
+// This shows how One Dark colors map to One Monokai
+
+/*
+ * One Dark -> One Monokai Mapping:
+ *
+ * Background:  $background (#282c34) -> #282c34 (same)
+ * Default:     $plain (#abb2bf) -> #abb2bf (same)
+ * Caret:       $caret (#528bff) -> #f8f8f0
+ * Comments:    $comment (#5c6370) -> #676f7d
+ *
+ * Syntax Elements:
+ * Keywords:    $purple (#c678dd) -> #e06c75 (pink)
+ * Strings:     $lime (#98c379) -> #e5c07b (gold)
+ * Numbers:     $brown (#d19a66) -> #c678dd (purple)
+ * Functions:   $blue (#61afef) -> #98c379 (lime)
+ * Classes:     $gold (#e5c07b) -> #61afef (blue)
+ * Types:       $cyan (#56b6c2) -> #56b6c2 (same)
+ * Variables:   $pink (#e06c75) -> #abb2bf (plain); this/self stay #e06c75
+ * Parameters:  -> #d19a66 (brown, italic)
+ * Constants:   $brown (#d19a66) -> #56b6c2 (cyan)
+ */
+
+// One Monokai Colors
 
 // Default
 $plain: #abb2bf;
@@ -7,28 +30,28 @@ $plain: #abb2bf;
 $background: #282c34;
 
 // Caret
-$caret: #528bff;
+$caret: #f8f8f0;
 
-// Function params
+// Keywords, this/self
 $pink: #e06c75;
 
-// Class name Identifiers,
+// Types, Constants
 $cyan: #56b6c2;
 
-// String
+// Functions
 $lime: #98c379;
 
-// Keywords
+// Numbers
 $purple: #c678dd;
 
-// Numbers, Constants, Markup attributes
+// Parameters, debugging status bar
 $brown: #d19a66;
 
-// Class name, Namespaces
+// Strings
 $gold: #e5c07b;
 
-// Method definitions, Function names
+// Classes
 $blue: #61afef;
 
 // Comments
-$comment: #5c6370;
+$comment: #676f7d;
