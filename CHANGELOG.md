@@ -1,7 +1,7 @@
 ## Changelog
 All notable changes to the "one-monokai" extension will be documented in this file.
 
-### Unreleased
+### v0.6.0
 
 - Theme much more of the workbench: panel, tabs, focus borders, buttons, inputs, menus, command palette and command center, peek view, settings editor, breadcrumbs, notifications, sticky scroll, inlay hints and chat
 - Source control colors for the editor gutter and file decorations
