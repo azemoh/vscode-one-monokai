@@ -1,54 +1,263 @@
-@import '../vars.css';
+/* Modern CSS Demo File for One Monokai Theme */
 
+/* CSS Custom Properties with diverse syntax for syntax highlight testing */
+:root {
+  /* Color variables with different formats: hex, rgb, hsl, rgba */
+  --primary: #9c27b0;
+  --secondary: rgb(33, 150, 243);
+  --accent: hsl(36, 100%, 50%);
+  --danger: rgba(244, 67, 54, 1);
+  
+  /* Sizes with different units */
+  --space-sm: 8px;
+  --space-md: 1rem;
+  --space-lg: 2.5em;
+  --space-xl: clamp(1.5rem, 5vw, 3rem);
+  
+  /* Different types of values */
+  --radius: 4px;
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --timing: 200ms var(--ease);
+  --fonts: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  
+  /* Complex values */
+  --gradient: linear-gradient(to right, var(--primary), var(--secondary));
+  --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --calc-value: calc(2 * var(--space-md) + var(--space-sm));
+}
+
+/* CSS Reset with modern approach */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Modern CSS Import statement */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Utility classes showcasing different CSS syntax structures */
+.text-center { text-align: center; }
+.hidden { display: none !important; }
+
+/* Accessibility class with object shorthand */
+.sr-only {
+  position: absolute;
+  inset: 0 0 0 0; /* logical property shorthand */
+  height: 1px; width: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%); /* modern alternative to clip */
+  white-space: nowrap;
+}
+
+/* Modern layout techniques */
+.grid {
+  display: grid;
+  grid: auto-flow dense / repeat(3, 1fr); /* grid shorthand */
+  gap: var(--space-md);
+  place-items: center; /* alignment shorthand */
+}
+
+/* Attribute selectors - different variations */
+[data-theme] { color-scheme: light dark; }
+[data-state="open"] { visibility: visible; }
+[class^="icon-"] { background-size: contain; }
+[lang|="en"] { font-family: var(--fonts); }
+
+/* Combinators and pseudo-classes */
+.dropdown:hover > .menu { display: block; }
+button:not([disabled]):is(:hover, :focus-visible) { outline: 2px solid var(--accent); }
+.card:where(.featured, .sponsored) { border-color: var(--primary); }
+
+/* Parent selector :has() */
+.container:has(> img) { aspect-ratio: 16/9; }
+form:has(:invalid) { border-color: var(--danger); }
+
+/* Component with property value variety */
 .button {
-  border: none !important;
-  display: -webkit-flex;
-  display: -moz-flex;
-  height: calc(100vw - 20px);
-  padding: 24px;
+  /* Layout */
+  display: grid;
+  place-items: center;
+  
+  /* Spacing with logical properties */
+  margin-block: auto;
+  padding: .75em 1.25em;
+  
+  /* Visual styling */
+  border: none;
+  border-radius: var(--radius);
+  background: var(--gradient);
+  
+  /* Typography */
+  color: white;
+  font: 500 1rem/1.5 var(--fonts);
+  letter-spacing: 0.01em;
+  
+  /* Interactive */
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  
+  /* Animation - shorthand vs. individual */
+  transition: transform var(--timing);
+  animation: 200ms pulse infinite alternate;
 }
 
-.button-primary {
-  background-color: blue;
-  color: #FFF;
+/* State selectors with different structures */
+.button:hover { filter: brightness(1.1); }
+.button:focus { outline-offset: 2px; }
+.button:active { transform: scale(0.98); }
+.button:disabled { opacity: 0.6; }
+.button::selection { background-color: transparent; }
+
+/* Pseudo-elements with varying properties */
+.card::before {
+  content: attr(data-label);
+  position: absolute; 
+  top: 0; right: 0;
+  transform: translate(50%, -50%) rotate(15deg);
 }
 
-.button:hover {
-  background-image: linear-gradient(#000, #FFF)
+.tooltip::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: 16px;
+  border: 8px solid transparent;
+  border-bottom-color: black;
 }
 
-.button::after {
-  content: none;
+/* Modern color syntaxes */
+.alert {
+  --alert-bg: color-mix(in srgb, var(--danger) 15%, white);
+  --alert-border: color-mix(in srgb, var(--danger) 70%, black);
+  background: var(--alert-bg);
+  border: 1px solid var(--alert-border);
+  color: rgb(from var(--danger) r g b / 0.9);
 }
 
-.button:last-of-type {
-  border-left: 1px solid #EAEAEA;
+/* Keyframes with various animation properties */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
 
-input[type="email"] {
-  padding: 15px;
+@keyframes pulse {
+  from { opacity: 0.6; scale: 0.98; }
+  to { opacity: 1; scale: 1; }
 }
 
-/* Edge */
-::-webkit-input-placeholder {
-  color: red;
+/* Scroll-driven animations */
+.parallax {
+  animation: 1s linear forwards fade-in;
+  animation-timeline: scroll(root);
+  animation-range: 0 400px;
 }
 
-/* Internet Explorer 10-11 */
-:-ms-input-placeholder {
-  color: red;
+/* Form elements with varied selectors */
+input[type="email"] { padding: 0.5em 1em; }
+textarea { resize: vertical; }
+
+/* Complex selector and property combinations */
+input:is([type="text"], [type="search"]):focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px hsla(0, 0%, 0%, 0.1);
 }
 
-::placeholder {
-  color: red;
+/* Various pseudo-elements */
+::placeholder { color: #767676; }
+::-webkit-scrollbar { width: 10px; }
+::-moz-selection { background: var(--primary); }
+::file-selector-button { border: 0; }
+
+/* Scroll behavior and snap points */
+.carousel {
+  scroll-behavior: smooth;
+  scroll-snap-type: inline mandatory;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  
+  /* Non-standard scrollbar styling */
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) transparent;
 }
 
-@media (min-width: 1280px) {
-  .button {
-    width: 50px;
+/* Scroll items with subgrid */
+.carousel > .item {
+  scroll-snap-align: center;
+  display: grid;
+  grid-template-rows: subgrid; /* modern subgrid feature */
+  grid-row: span 3;
+}
+
+/* Container query with style queries */
+@container style(--theme: dark) {
+  .card-content { color: white; }
+}
+
+@container card (min-width: 400px) {
+  .card-content {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: min(5%, 2rem);
   }
 }
 
-#banner {
-  margin: 0 auto;
+/* Container elements with different container types */
+.card-container {
+  container: card / inline-size; /* container shorthand */
+  container-type: inline-size;
 }
+
+.sidebar-container {
+  container-name: sidebar;
+  container-type: size; /* both dimensions */
+}
+
+/* Media queries with different features */
+@media (prefers-reduced-motion) {
+  * { animation: none !important; transition: none !important; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  
+  .card { 
+    background-color: #1e1e1e;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.1); 
+  }
+}
+
+/* Range and complex media queries */
+@media (hover: hover) and (min-width: 768px) {
+  .menu-item:hover .submenu { opacity: 1; }
+}
+
+/* Media query with calculation */
+@media screen and (max-width: calc(640px - 1rem)) {
+  .sidebar { display: none; }
+}
+
+/* Math functions and calculations */
+#banner {
+  width: min(100% - 2rem, 1200px);
+  height: max(300px, 20vh);
+  padding: clamp(1rem, 4%, 2.5rem);
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+section > h2 {
+  font-size: calc(1.2rem + 1vw);
+  line-height: calc(1em + 0.5rem);
+}
+
+/* Layer and import statements */
+@layer base, components, utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
