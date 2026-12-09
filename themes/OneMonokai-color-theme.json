@@ -68,7 +68,7 @@
     "editorError.foreground": "#c24038",
     "editorGroup.emptyBackground": "#181A1F",
     "editorGroup.border": "#181A1F",
-    "editorGroupHeader.tabsBackground": "#21252B",
+    "editorGroupHeader.tabsBackground": "#1d1f23",
     "editorGroupHeader.tabsBorder": "#181A1F",
     "editorGutter.addedBackground": "#98c379",
     "editorGutter.deletedBackground": "#e06c75",
