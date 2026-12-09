@@ -1,7 +1,7 @@
 ## Changelog
 All notable changes to the "one-monokai" extension will be documented in this file.
 
-### Unreleased
+### v1.0.0
 
 - Turn on semantic highlighting: parameters, constants, classes and functions keep their color wherever they are used, not only where they are declared. Turn it off with `"editor.semanticHighlighting.enabled": false`
 - Built-in globals such as `Math`, `console` and `document` keep their existing colors
