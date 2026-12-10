@@ -1,6 +1,10 @@
 ## Changelog
 All notable changes to the "one-monokai" extension will be documented in this file.
 
+### v1.2.0
+
+- Add **One Monokai Classic**: the same theme with semantic highlighting off, so code looks the way it did before 1.0.0. Pick it in **Preferences: Color Theme**
+
 ### v1.1.0
 
 - Outer brackets are orange instead of string gold, so a bracket next to a string stands out
