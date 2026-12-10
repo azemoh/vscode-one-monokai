@@ -1,6 +1,15 @@
 ## Changelog
 All notable changes to the "one-monokai" extension will be documented in this file.
 
+### v1.1.0
+
+- Outer brackets are orange instead of string gold, so a bracket next to a string stands out
+- Whitespace dots are visible inside selections and on the current line
+- Dockerfile with the Container Tools extension: arguments are no longer orange italic, and variables, base images and stage names have their own colors
+- AsciiDoc headings, bold text, list markers and links match Markdown
+- Color `constant.numeric.boolean` and `constant.numeric.null` (used by some extensions) like other built-in constants
+- Also published to Open VSX
+
 ### v1.0.1
 
 - Make the active tab easier to spot with VS Code's Modern UI (`workbench.experimental.modernUI`)
