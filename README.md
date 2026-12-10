@@ -27,7 +27,7 @@ or search for "One Monokai" in the Extensions view.
 
 Then open the command palette, run **Preferences: Color Theme** and pick **One Monokai**.
 
-Prefer the colors from before 1.0.0? Pick **One Monokai Classic** instead. It's the same theme with semantic highlighting off.
+Prefer the look from before 0.6.0? Pick **One Monokai Classic** instead. It has the older workbench colors and no semantic highlighting.
 
 ## Palette
 
