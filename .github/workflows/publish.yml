@@ -8,7 +8,7 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    # The Marketplace trusted publishing policy only accepts this workflow file in this environment.
+    # The Marketplace and Open VSX trusted publishers only accept this workflow file in this environment.
     environment: release
     permissions:
       contents: write
@@ -23,6 +23,7 @@ jobs:
         run: test "${GITHUB_REF_NAME#v}" = "$(node -p "require('./package.json').version")"
       - run: npx @vscode/vsce@4 package -o one-monokai.vsix
       - run: npx @vscode/vsce@4 publish --oidc --packagePath one-monokai.vsix
+      - run: npx ovsx@1 publish one-monokai.vsix --trusted-publishing
       - name: Create GitHub release
         if: github.ref_type == 'tag'
         env:
