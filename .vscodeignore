@@ -3,6 +3,8 @@
 demo/**
 colors.scss
 icon.svg
-screenshot-*.png
+hero.png
 upgrade-plan.md
 *.vsix
+.github/**
+.ruby-lsp/**
