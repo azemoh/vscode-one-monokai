@@ -17,6 +17,11 @@
                 "label": "One Monokai",
                 "uiTheme": "vs-dark",
                 "path": "./themes/OneMonokai-color-theme.json"
+            },
+            {
+                "label": "One Monokai Classic",
+                "uiTheme": "vs-dark",
+                "path": "./themes/OneMonokai-Classic-color-theme.json"
             }
         ]
     },

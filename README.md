@@ -27,6 +27,8 @@ or search for "One Monokai" in the Extensions view.
 
 Then open the command palette, run **Preferences: Color Theme** and pick **One Monokai**.
 
+Prefer the colors from before 1.0.0? Pick **One Monokai Classic** instead. It's the same theme with semantic highlighting off.
+
 ## Palette
 
 | Role | Color |
@@ -45,7 +47,7 @@ Then open the command palette, run **Preferences: Color Theme** and pick **One M
 
 ## What's covered
 
-- **Semantic highlighting** is on, so parameters, constants, classes and functions keep their color wherever they're used. Turn it off with `"editor.semanticHighlighting.enabled": false`.
+- **Semantic highlighting** is on, so parameters, constants, classes and functions keep their color wherever they're used. One Monokai Classic leaves it off.
 - **Languages** tuned beyond the defaults: TypeScript and JavaScript, Python (with Pylance), CSS, SCSS and Less, ERB, JSON, Markdown, AsciiDoc, diffs, and Dockerfiles with the Container Tools extension.
 - **The whole workbench**: sidebar, tabs (including the Modern UI), panel, command palette, peek view, notifications, source control gutter, bracket pair colors and inlay hints.
 
