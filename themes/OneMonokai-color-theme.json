@@ -11,7 +11,10 @@
     "variable.builtin": "#56b6c2",
     "variable.readonly:python": "#56b6c2",
     "selfParameter": { "foreground": "#e06c75", "italic": false },
-    "clsParameter": { "foreground": "#e06c75", "italic": false }
+    "clsParameter": { "foreground": "#e06c75", "italic": false },
+    "parameter:dockerfile": { "foreground": "#abb2bf", "italic": false },
+    "variable:dockerfile": "#56b6c2",
+    "namespace:dockerfile": "#61afef"
   },
   "colors": {
     "activityBar.activeBorder": "#528bff",
@@ -56,10 +59,10 @@
     "editor.foreground": "#abb2bf",
     "editor.lineHighlightBackground": "#383E4A",
     "editor.selectionBackground": "#4b5263",
-    "editorBracketHighlight.foreground1": "#e5c07b",
+    "editorBracketHighlight.foreground1": "#d19a66",
     "editorBracketHighlight.foreground2": "#c678dd",
     "editorBracketHighlight.foreground3": "#56b6c2",
-    "editorBracketHighlight.foreground4": "#e5c07b",
+    "editorBracketHighlight.foreground4": "#d19a66",
     "editorBracketHighlight.foreground5": "#c678dd",
     "editorBracketHighlight.foreground6": "#56b6c2",
     "editorBracketHighlight.unexpectedBracket.foreground": "#e06c75",
@@ -96,7 +99,7 @@
     "editorSuggestWidget.highlightForeground": "#61afef",
     "editorUnnecessaryCode.opacity": "#000000c0",
     "editorWarning.foreground": "#e5c07b",
-    "editorWhitespace.foreground": "#484a50",
+    "editorWhitespace.foreground": "#abb2bf4c",
     "editorWidget.background": "#21252B",
     "errorForeground": "#e06c75",
     "focusBorder": "#528bff",
@@ -293,7 +296,11 @@
     },
     {
       "name": "Built-in constant",
-      "scope": "constant.language",
+      "scope": [
+        "constant.language",
+        "constant.numeric.boolean",
+        "constant.numeric.null"
+      ],
       "settings": {
         "foreground": "#56b6c2"
       }
@@ -622,7 +629,10 @@
       "scope": [
         "punctuation.definition.italic.markdown",
         "punctuation.definition.bold.markdown",
-        "punctuation.definition.heading.markdown"
+        "punctuation.definition.heading.markdown",
+        "markup.heading.marker.asciidoc",
+        "markup.bold.asciidoc punctuation.definition.asciidoc",
+        "markup.italic.asciidoc punctuation.definition.asciidoc"
       ],
       "settings": {
         "foreground": "#676f7d"
@@ -637,21 +647,36 @@
     },
     {
       "name": "Markdown: Link",
-      "scope": "markup.underline.link.markdown",
+      "scope": [
+        "markup.underline.link.markdown",
+        "markup.link.asciidoc",
+        "markup.link.email.asciidoc"
+      ],
       "settings": {
         "foreground": "#61afef"
       }
     },
     {
       "name": "Markup: Bold",
-      "scope": "markup.bold.markdown",
+      "scope": [
+        "markup.bold.markdown",
+        "markup.bold.asciidoc"
+      ],
       "settings": {
         "fontStyle": "bold"
       }
     },
     {
       "name": "Markup: Heading",
-      "scope": "markup.heading.markdown",
+      "scope": [
+        "markup.heading.markdown",
+        "markup.heading.heading-0.asciidoc",
+        "markup.heading.heading-1.asciidoc",
+        "markup.heading.heading-2.asciidoc",
+        "markup.heading.heading-3.asciidoc",
+        "markup.heading.heading-4.asciidoc",
+        "markup.heading.heading-5.asciidoc"
+      ],
       "settings": {
         "fontStyle": "bold",
         "foreground": "#e06c75"
@@ -684,7 +709,10 @@
     },
     {
       "name": "Markup: List Punctuation",
-      "scope": "punctuation.definition.list_item.markdown",
+      "scope": [
+        "punctuation.definition.list_item.markdown",
+        "punctuation.definition.list.begin.asciidoc"
+      ],
       "settings": {
         "fontStyle": "bold",
         "foreground": "#ffffff"
