@@ -1,6 +1,12 @@
 ## Changelog
 All notable changes to the "one-monokai" extension will be documented in this file.
 
+### v1.3.0
+
+- Text in the editor, Explorer, quick open, inputs and notifications is back to VS Code's brighter defaults, as before 0.6.0
+- Brackets are back to VS Code's bright gold, orchid and blue
+- **One Monokai Classic** now also has the workbench colors from before 0.6.0
+
 ### v1.2.0
 
 - Add **One Monokai Classic**: the same theme with semantic highlighting off, so code looks the way it did before 1.0.0. Pick it in **Preferences: Color Theme**
